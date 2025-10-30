@@ -6,9 +6,21 @@
     <title>Document</title>
 </head>
 <body>
-    <p>
-        text
-    </p>
+   
+    <h1 id="title">title</h1>
+    <button onclick="changeBtnClick1()">change innerText</button>
+    <button onclick="changeBtnClick2()">change innerHTML</button>
+    <script>
+        const pageTitle = document.getElementById("title")
+
+        function changeBtnClick1() {
+            pageTitle.innerText = "TITLE"
+        }
+
+        function changeBtnClick2() {
+          pageTitle.innerHTML = "<i>TITLE</i>"
+        }
+    </script>
 </body>
 </html>
 
